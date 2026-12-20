@@ -137,3 +137,9 @@ Switching backend is one line in `application.yaml` — no code changes.
 Distribution outside the organization is prohibited.
 Commercial usage is not authorized.
 Contact the maintainer team for access guidelines.
+
+
+## 📌 使用说明
+本仓库资源仅供学习参考，请合理合规使用。
+使用中有疑问，可在 Issue 留言交流。
+感谢支持，欢迎 Star ⭐
